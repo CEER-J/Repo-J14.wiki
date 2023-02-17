@@ -8,6 +8,6 @@ Design a automated dispensing Machine, which should be fully automatic, portable
 Bifurcating object,constraints and functions.
 Problem definition
 ### Scrum master:
-electrical scrum master:divesh
-assemble:sneha
-cuting matirial :priyanka
+# electrical scrum master:divesh
+# assemble:sneha
+# cuting matirial :priyanka
